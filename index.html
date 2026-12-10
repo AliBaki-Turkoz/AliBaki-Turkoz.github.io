@@ -241,10 +241,18 @@ footer .wrap{color:var(--band-muted)} footer a{color:var(--band-accent)}
 .cf-field [aria-invalid="true"]{border-color:#C62828;box-shadow:0 0 0 3px rgba(198,40,40,.14)}
 .cf-meta-row{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);font-family:var(--f-mono);font-size:.74rem;color:var(--muted);margin-top:.2rem}
 .cf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
-.cf-privacy{margin:var(--s4) 0 0;font-size:.82rem;color:var(--muted);line-height:1.5}
-.cf-privacy details{margin-top:.35rem}
-.cf-privacy summary{cursor:pointer;color:var(--accent);font-family:var(--f-mono);font-size:.74rem;display:inline-block}
-.cf-privacy details p{margin:.4rem 0 0;font-size:.8rem;color:var(--muted)}
+.cf-kvkk{margin:var(--s4) 0 0;font-size:.83rem;color:var(--muted);line-height:1.55}
+.cf-kvkk details{margin:0 0 var(--s3);border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:.6rem .85rem}
+.cf-kvkk summary{cursor:pointer;color:var(--accent);font-family:var(--f-mono);font-size:.75rem;font-weight:500;letter-spacing:.02em}
+.cf-kvkk-body{margin-top:.65rem;padding-top:.65rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);line-height:1.55}
+.cf-kvkk-body p{margin:0 0 .45rem}
+.cf-kvkk-body ul{margin:.2rem 0 .45rem;padding-left:1.15rem}
+.cf-kvkk-body li{margin-bottom:.3rem}
+.cf-kvkk-body strong{color:var(--fg);font-weight:600}
+.cf-consent{display:flex;align-items:flex-start;gap:.65rem;padding:.75rem .85rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer;color:var(--fg);font-size:.83rem;line-height:1.5;transition:border-color .15s ease,box-shadow .15s ease}
+.cf-consent:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+.cf-consent input[type="checkbox"]{margin:.2rem 0 0;width:1rem;height:1rem;flex:none;accent-color:var(--accent);cursor:pointer}
+.cf-consent[data-invalid="true"]{border-color:#C62828;box-shadow:0 0 0 3px rgba(198,40,40,.14)}
 .cf-status{margin-top:var(--s4);padding:.75rem 1rem;border-radius:6px;font-size:.9rem;line-height:1.5;border:1px solid var(--line)}
 .cf-status.ok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--fg)}
 .cf-status.err{background:color-mix(in srgb,#C62828 10%,var(--surface));border-color:color-mix(in srgb,#C62828 45%,transparent);color:var(--fg)}
@@ -430,7 +438,7 @@ footer .wrap{color:var(--band-muted)} footer a{color:var(--band-accent)}
       <div class="content">
         <div class="contact-card">
           <h2><span lang="tr">Benimle İletişime Geçin</span><span lang="en">Get in Touch</span></h2>
-          <p class="contact-intro"><span lang="tr">İş fırsatları, araştırma ve profesyonel iş birlikleri için aşağıdaki formdan bana doğrudan yazabilirsiniz. Mesajınız e-posta adresinizle birlikte doğrudan gelen kutuma iletilir.</span><span lang="en">For job opportunities, research, or professional collaborations, feel free to send me a message directly. Your message is delivered straight to my inbox along with your email address.</span></p>
+          <p class="contact-intro"><span lang="tr">İş fırsatları, araştırma ve profesyonel iş birlikleri için aşağıdaki formdan bana doğrudan yazabilirsiniz.</span><span lang="en">For job opportunities, research, or professional collaborations, feel free to send me a message directly.</span></p>
           <form id="contact-form" action="https://formspree.io/f/mrpkewak" method="POST" novalidate>
             <input type="hidden" name="_subject" id="cf-hidden-subject" value="[Portfolio] Yeni İletişim Mesajı">
             <input type="hidden" name="site_lang" id="cf-site-lang" value="TR">
@@ -472,13 +480,34 @@ footer .wrap{color:var(--band-muted)} footer a{color:var(--band-accent)}
                 </div>
               </div>
             </div>
-            <div class="cf-privacy">
-              <span lang="tr">Paylaştığınız bilgiler yalnızca mesajınızı değerlendirmek ve sizinle iletişim kurmak amacıyla kullanılır. Lütfen hassas kişisel veri veya gizli şirket bilgisi paylaşmayınız.</span>
-              <span lang="en">Your information is used solely to review your inquiry and communicate with you. Please do not include sensitive personal data or confidential company information.</span>
+            <div class="cf-kvkk">
               <details>
-                <summary><span lang="tr">Gizlilik ve iletim bilgisi</span><span lang="en">Privacy &amp; delivery notice</span></summary>
-                <p><span lang="tr">Bu form verileri HTTPS üzerinden Formspree altyapısı aracılığıyla e-posta kutuma iletilir; pazarlama amacıyla kullanılmaz ve üçüncü taraflarla paylaşılmaz. Mesajınızın silinmesini talep etmek için aynı kanaldan ulaşabilirsiniz.</span><span lang="en">Submissions are delivered over HTTPS via Formspree to my email inbox; they are never used for marketing or shared with third parties. You may reach out via the same channel to request deletion of your message.</span></p>
+                <summary><span lang="tr">KVKK Aydınlatma Metni</span><span lang="en">Personal Data &amp; KVKK Privacy Notice</span></summary>
+                <div class="cf-kvkk-body" lang="tr">
+                  <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusu sıfatıyla <strong>Ali Baki Türköz</strong> tarafından bu iletişim formu aracılığıyla iletilen kişisel verileriniz aşağıda belirtilen kapsamda işlenmektedir:</p>
+                  <ul>
+                    <li><strong>İşlenen Veriler:</strong> Ad soyad, e-posta adresi, isteğe bağlı şirket/kurum bilgisi, konu ve mesaj içeriği.</li>
+                    <li><strong>İşleme Amacı ve Hukuki Sebep:</strong> İletişim talebinizin değerlendirilmesi ve tarafınıza dönüş yapılması amacıyla; KVKK m. 5/2-(f) (ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaat) ve açık rızanıza dayanarak işlenir. Ticari veya pazarlama amacıyla kullanılmaz.</li>
+                    <li><strong>Veri Aktarımı ve Yurt Dışı Altyapı (KVKK m. 9):</strong> Form verileri HTTPS üzerinden şifrelenerek yurt dışı merkezli <strong>Formspree</strong> altyapısı aracılığıyla iletilir ve e-posta servis sağlayıcısına ulaşır. Bunun dışında üçüncü taraflarla pazarlama veya ticari amaçla paylaşılmaz.</li>
+                    <li><strong>Saklama Süresi ve Uyarı:</strong> Verileriniz yalnızca iletişimin yürütülmesi için makul süre boyunca saklanır. Lütfen mesajınızda özel nitelikli kişisel veri (kimlik numarası, sağlık bilgisi vb.) veya gizli şirket bilgisi paylaşmayınız.</li>
+                    <li><strong>KVKK m. 11 Kapsamındaki Haklarınız:</strong> Verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini/yok edilmesini isteme haklarına sahipsiniz. Taleplerinizi bu iletişim formu veya LinkedIn üzerinden iletebilirsiniz.</li>
+                  </ul>
+                </div>
+                <div class="cf-kvkk-body" lang="en">
+                  <p>Under Law No. 6698 on the Protection of Personal Data (KVKK), personal data submitted through this contact form is processed by <strong>Ali Baki Türköz</strong> as data controller as follows:</p>
+                  <ul>
+                    <li><strong>Data Processed:</strong> Full name, email address, optional company/organization, subject, and message content.</li>
+                    <li><strong>Purpose &amp; Legal Basis:</strong> Processed solely to review and respond to your inquiry based on legitimate interest (KVKK Art. 5/2-f) and your explicit consent; never used for marketing or commercial solicitation.</li>
+                    <li><strong>Cross-Border Delivery (KVKK Art. 9):</strong> Submissions are transmitted over HTTPS via <strong>Formspree</strong> (hosted abroad) to my email provider and are not shared with third parties for commercial purposes.</li>
+                    <li><strong>Retention &amp; Notice:</strong> Data is kept only as long as reasonably needed to handle the inquiry. Please do not share sensitive personal data (ID numbers, health data, etc.) or confidential company information.</li>
+                    <li><strong>Your Rights (KVKK Art. 11):</strong> You may request information about, correction of, or deletion of your personal data at any time via this contact form or LinkedIn.</li>
+                  </ul>
+                </div>
               </details>
+              <label class="cf-consent" id="cf-kvkk-wrap" for="cf-kvkk">
+                <input type="checkbox" id="cf-kvkk" name="kvkk_consent" value="Onaylandı / Accepted" required>
+                <span><span lang="tr">KVKK Aydınlatma Metni’ni okudum; paylaştığım bilgilerin yalnızca iletişim talebimin değerlendirilmesi ve yanıtlanması amacıyla işlenmesini ve form iletimi kapsamında Formspree altyapısı üzerinden yurt dışına aktarılmasını onaylıyorum.</span><span lang="en">I have read the Personal Data &amp; KVKK Privacy Notice and consent to the processing of my submitted information solely to review and respond to my inquiry, including cross-border delivery via Formspree.</span><span class="cf-req" aria-hidden="true">*</span></span>
+              </label>
             </div>
             <div id="cf-status" class="cf-status" role="status" aria-live="polite" hidden></div>
             <div class="cf-actions">
@@ -549,6 +578,7 @@ footer .wrap{color:var(--band-muted)} footer a{color:var(--band-accent)}
     var cfTexts={
       tr:{
         invalid:'Lütfen zorunlu alanları geçerli bilgilerle doldurun.',
+        kvkkRequired:'Devam etmek için lütfen KVKK Aydınlatma Metni ve veri işleme onay kutusunu işaretleyin.',
         notConfigured:'Form henüz Formspree hesabına bağlanmadı. Lütfen index.html içindeki FORMSPREE_FORM_ID alanını kendi form kodunuzla değiştirin.',
         ok:'Mesajınız başarıyla gönderildi. İlginiz için teşekkür ederim, en kısa sürede dönüş yapacağım.',
         rate:'Çok fazla istek gönderildi. Lütfen kısa bir süre sonra tekrar deneyin veya LinkedIn üzerinden ulaşın.',
@@ -556,6 +586,7 @@ footer .wrap{color:var(--band-muted)} footer a{color:var(--band-accent)}
       },
       en:{
         invalid:'Please complete all required fields with valid information.',
+        kvkkRequired:'Please check the Personal Data & KVKK consent box before sending your message.',
         notConfigured:'This form is not connected to Formspree yet. Please replace FORMSPREE_FORM_ID in index.html with your Formspree form ID.',
         ok:'Your message has been sent successfully. Thank you for reaching out — I will get back to you soon.',
         rate:'Too many requests. Please try again shortly or reach out via LinkedIn.',
@@ -572,10 +603,15 @@ footer .wrap{color:var(--band-muted)} footer a{color:var(--band-accent)}
       cfSubmit.querySelector('.cf-btn-idle').hidden=busy;
       cfSubmit.querySelector('.cf-btn-busy').hidden=!busy;
     }
+    var cfKvkk=document.getElementById('cf-kvkk');
+    var cfKvkkWrap=document.getElementById('cf-kvkk-wrap');
     cfMsg.addEventListener('input',function(){updateCounter()});
     cfForm.querySelectorAll('input,select,textarea').forEach(function(el){
       el.addEventListener('input',function(){el.removeAttribute('aria-invalid')});
-      el.addEventListener('change',function(){el.removeAttribute('aria-invalid')});
+      el.addEventListener('change',function(){
+        el.removeAttribute('aria-invalid');
+        if(el===cfKvkk&&cfKvkkWrap)cfKvkkWrap.removeAttribute('data-invalid');
+      });
     });
     cfForm.addEventListener('submit',function(e){
       e.preventDefault();
@@ -601,9 +637,22 @@ footer .wrap{color:var(--band-muted)} footer a{color:var(--band-accent)}
       mark(emailEl,emailRe.test(emailEl.value.trim()));
       mark(subjEl,subjEl.value!=='');
       mark(msgEl,msgEl.value.trim().length>=10);
+      var kvkkOk=!cfKvkk||cfKvkk.checked;
+      if(!kvkkOk){
+        cfKvkk.setAttribute('aria-invalid','true');
+        if(cfKvkkWrap)cfKvkkWrap.setAttribute('data-invalid','true');
+      }else if(cfKvkk){
+        cfKvkk.removeAttribute('aria-invalid');
+        if(cfKvkkWrap)cfKvkkWrap.removeAttribute('data-invalid');
+      }
       if(firstBad){
         showStatus('err',t.invalid);
         firstBad.focus();
+        return;
+      }
+      if(!kvkkOk){
+        showStatus('err',t.kvkkRequired);
+        cfKvkk.focus();
         return;
       }
       if(cfForm.action.indexOf('FORMSPREE_FORM_ID')!==-1){
